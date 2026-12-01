@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796079990,
+  "generated_at": 1796125677,
   "contests": [
     {
       "key": "codeforces:2286",
@@ -63,6 +63,18 @@
       "rated": null
     },
     {
+      "key": "codeforces:2294",
+      "site": "codeforces",
+      "title": "Codeforces Round 1139 (Div. 2)",
+      "url": "https://codeforces.com/contest/2294",
+      "start": 1796481300,
+      "end": 1796488500,
+      "duration": 7200,
+      "kind": "contest",
+      "note": "CF",
+      "rated": null
+    },
+    {
       "key": "leetcode:weekly-contest-531",
       "site": "leetcode",
       "title": "Weekly Contest 531",
@@ -72,18 +84,6 @@
       "duration": 5400,
       "kind": "contest",
       "note": "Weekly",
-      "rated": null
-    },
-    {
-      "key": "codeforces:2294",
-      "site": "codeforces",
-      "title": "Codeforces Round (Div. 2)",
-      "url": "https://codeforces.com/contest/2294",
-      "start": 1796567700,
-      "end": 1796574900,
-      "duration": 7200,
-      "kind": "contest",
-      "note": "CF",
       "rated": null
     },
     {
@@ -262,7 +262,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     },
     {
       "id": "atcoder",
@@ -270,7 +270,7 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     },
     {
       "id": "codechef",
@@ -278,7 +278,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     },
     {
       "id": "leetcode",
@@ -286,7 +286,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     },
     {
       "id": "hackerrank",
@@ -294,7 +294,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     },
     {
       "id": "hackerearth",
@@ -302,7 +302,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796079990
+      "last_success": 1796125677
     }
   ]
 }
