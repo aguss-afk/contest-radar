@@ -1,31 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1796205904,
+  "generated_at": 1796301345,
   "contests": [
-    {
-      "key": "codeforces:2286",
-      "site": "codeforces",
-      "title": "Kotlin Heroes: Practice 15",
-      "url": "https://codeforces.com/contest/2286",
-      "start": 1796135400,
-      "end": 1796740200,
-      "duration": 604800,
-      "kind": "contest",
-      "note": "ICPC",
-      "rated": null
-    },
-    {
-      "key": "codechef:84873",
-      "site": "codechef",
-      "title": "Starters 267",
-      "url": "https://www.codechef.com/START267",
-      "start": 1796221800,
-      "end": 1796229000,
-      "duration": 7200,
-      "kind": "contest",
-      "note": "",
-      "rated": null
-    },
     {
       "key": "hackerrank:407567",
       "site": "hackerrank",
@@ -255,6 +231,18 @@
       "rated": null
     },
     {
+      "key": "codechef:85450",
+      "site": "codechef",
+      "title": "Starters 272",
+      "url": "https://www.codechef.com/START272",
+      "start": 1799245800,
+      "end": 1799253000,
+      "duration": 7200,
+      "kind": "contest",
+      "note": "",
+      "rated": null
+    },
+    {
       "key": "atcoder:agc082",
       "site": "atcoder",
       "title": "AtCoder Grand Contest 082",
@@ -284,9 +272,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     },
     {
       "id": "atcoder",
@@ -294,7 +282,7 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     },
     {
       "id": "codechef",
@@ -302,7 +290,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     },
     {
       "id": "leetcode",
@@ -310,7 +298,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     },
     {
       "id": "hackerrank",
@@ -318,7 +306,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     },
     {
       "id": "hackerearth",
@@ -326,7 +314,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796205904
+      "last_success": 1796301345
     }
   ]
 }
