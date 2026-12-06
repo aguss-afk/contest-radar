@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796527430,
+  "generated_at": 1796559688,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -108,6 +108,18 @@
       "duration": 5400,
       "kind": "contest",
       "note": "Weekly",
+      "rated": null
+    },
+    {
+      "key": "codeforces:2296",
+      "site": "codeforces",
+      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "url": "https://codeforces.com/contest/2296",
+      "start": 1797149100,
+      "end": 1797167100,
+      "duration": 18000,
+      "kind": "contest",
+      "note": "ICPC",
       "rated": null
     },
     {
@@ -248,9 +260,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     },
     {
       "id": "atcoder",
@@ -258,7 +270,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     },
     {
       "id": "codechef",
@@ -266,7 +278,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     },
     {
       "id": "leetcode",
@@ -274,7 +286,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     },
     {
       "id": "hackerrank",
@@ -282,7 +294,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     },
     {
       "id": "hackerearth",
@@ -290,7 +302,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796527430
+      "last_success": 1796559688
     }
   ]
 }
