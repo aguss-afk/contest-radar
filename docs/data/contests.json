@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796509565,
+  "generated_at": 1796527430,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -13,18 +13,6 @@
       "kind": "contest",
       "note": "",
       "rated": false
-    },
-    {
-      "key": "leetcode:weekly-contest-531",
-      "site": "leetcode",
-      "title": "Weekly Contest 531",
-      "url": "https://leetcode.com/contest/weekly-contest-531/",
-      "start": 1796524200,
-      "end": 1796529600,
-      "duration": 5400,
-      "kind": "contest",
-      "note": "Weekly",
-      "rated": null
     },
     {
       "key": "codechef:86326",
@@ -109,6 +97,18 @@
       "kind": "contest",
       "note": "",
       "rated": false
+    },
+    {
+      "key": "leetcode:weekly-contest-532",
+      "site": "leetcode",
+      "title": "Weekly Contest 532",
+      "url": "https://leetcode.com/contest/weekly-contest-532/",
+      "start": 1797129000,
+      "end": 1797134400,
+      "duration": 5400,
+      "kind": "contest",
+      "note": "Weekly",
+      "rated": null
     },
     {
       "key": "atcoder:agc080",
@@ -250,7 +250,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     },
     {
       "id": "atcoder",
@@ -258,7 +258,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     },
     {
       "id": "codechef",
@@ -266,7 +266,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     },
     {
       "id": "leetcode",
@@ -274,7 +274,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     },
     {
       "id": "hackerrank",
@@ -282,7 +282,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     },
     {
       "id": "hackerearth",
@@ -290,7 +290,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796509565
+      "last_success": 1796527430
     }
   ]
 }
