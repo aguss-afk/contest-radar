@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796609674,
+  "generated_at": 1796643724,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -65,7 +65,7 @@
     {
       "key": "codeforces:2295",
       "site": "codeforces",
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1140 (Div. 3)",
       "url": "https://codeforces.com/contest/2295",
       "start": 1796999700,
       "end": 1797007800,
@@ -262,7 +262,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     },
     {
       "id": "atcoder",
@@ -270,7 +270,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     },
     {
       "id": "codechef",
@@ -278,7 +278,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     },
     {
       "id": "leetcode",
@@ -286,7 +286,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     },
     {
       "id": "hackerrank",
@@ -294,7 +294,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     },
     {
       "id": "hackerearth",
@@ -302,7 +302,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796609674
+      "last_success": 1796643724
     }
   ]
 }
