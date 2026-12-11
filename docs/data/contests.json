@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1796961203,
+  "generated_at": 1797020840,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -15,15 +15,15 @@
       "rated": false
     },
     {
-      "key": "codeforces:2295",
+      "key": "codeforces:gym-106891",
       "site": "codeforces",
-      "title": "Codeforces Round 1140 (Div. 3)",
-      "url": "https://codeforces.com/contest/2295",
-      "start": 1796999700,
-      "end": 1797007800,
-      "duration": 8100,
-      "kind": "contest",
-      "note": "ICPC",
+      "title": "2026 Fall UT CS104c Final",
+      "url": "https://codeforces.com/gym/106891",
+      "start": 1797037200,
+      "end": 1797044400,
+      "duration": 7200,
+      "kind": "gym",
+      "note": "Gym",
       "rated": null
     },
     {
@@ -63,6 +63,18 @@
       "rated": false
     },
     {
+      "key": "codeforces:gym-106892",
+      "site": "codeforces",
+      "title": "2026 Taiwan NHSPC Mock Contest (Mirror)",
+      "url": "https://codeforces.com/gym/106892",
+      "start": 1797123600,
+      "end": 1797141600,
+      "duration": 18000,
+      "kind": "gym",
+      "note": "Gym",
+      "rated": null
+    },
+    {
       "key": "leetcode:weekly-contest-532",
       "site": "leetcode",
       "title": "Weekly Contest 532",
@@ -96,6 +108,18 @@
       "duration": 10800,
       "kind": "contest",
       "note": "Rated ≥ 2400",
+      "rated": null
+    },
+    {
+      "key": "codechef:88458",
+      "site": "codechef",
+      "title": "Monday Munch - DSA Challenge 033 (Rated)",
+      "url": "https://www.codechef.com/DSAMONDAY033",
+      "start": 1797255000,
+      "end": 1797265800,
+      "duration": 10800,
+      "kind": "contest",
+      "note": "",
       "rated": null
     },
     {
@@ -272,9 +296,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     },
     {
       "id": "atcoder",
@@ -282,15 +306,15 @@
       "ok": true,
       "count": 11,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     },
     {
       "id": "codechef",
       "name": "CodeChef",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     },
     {
       "id": "leetcode",
@@ -298,7 +322,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     },
     {
       "id": "hackerrank",
@@ -306,7 +330,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     },
     {
       "id": "hackerearth",
@@ -314,7 +338,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1796961203
+      "last_success": 1797020840
     }
   ]
 }
