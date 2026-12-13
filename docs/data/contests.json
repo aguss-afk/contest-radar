@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1797072146,
+  "generated_at": 1797128556,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -13,18 +13,6 @@
       "kind": "contest",
       "note": "",
       "rated": false
-    },
-    {
-      "key": "atcoder:abc488",
-      "site": "atcoder",
-      "title": "AtCoder Beginner Contest 488",
-      "url": "https://atcoder.jp/contests/abc488",
-      "start": 1797076800,
-      "end": 1797082800,
-      "duration": 6000,
-      "kind": "contest",
-      "note": "Rated ≤ 1999",
-      "rated": null
     },
     {
       "key": "hackerrank:405563",
@@ -132,6 +120,18 @@
       "duration": 7200,
       "kind": "contest",
       "note": "",
+      "rated": null
+    },
+    {
+      "key": "leetcode:biweekly-contest-198",
+      "site": "leetcode",
+      "title": "Biweekly Contest 198",
+      "url": "https://leetcode.com/contest/biweekly-contest-198/",
+      "start": 1797690600,
+      "end": 1797696000,
+      "duration": 5400,
+      "kind": "contest",
+      "note": "Weekly",
       "rated": null
     },
     {
@@ -274,15 +274,15 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     },
     {
       "id": "codechef",
@@ -290,15 +290,15 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     },
     {
       "id": "leetcode",
       "name": "LeetCode",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     },
     {
       "id": "hackerrank",
@@ -306,7 +306,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     },
     {
       "id": "hackerearth",
@@ -314,7 +314,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797072146
+      "last_success": 1797128556
     }
   ]
 }
