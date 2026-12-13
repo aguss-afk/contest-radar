@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1797128556,
+  "generated_at": 1797179127,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -13,66 +13,6 @@
       "kind": "contest",
       "note": "",
       "rated": false
-    },
-    {
-      "key": "hackerrank:405563",
-      "site": "hackerrank",
-      "title": "Orchestrate December'26",
-      "url": "https://www.hackerrank.com/contests/hackerrank-orchestrate-december26",
-      "start": 1797078600,
-      "end": 1797165000,
-      "duration": 86400,
-      "kind": "contest",
-      "note": "",
-      "rated": false
-    },
-    {
-      "key": "codeforces:gym-106892",
-      "site": "codeforces",
-      "title": "2026 Taiwan NHSPC Mock Contest (Mirror)",
-      "url": "https://codeforces.com/gym/106892",
-      "start": 1797123600,
-      "end": 1797141600,
-      "duration": 18000,
-      "kind": "gym",
-      "note": "Gym",
-      "rated": null
-    },
-    {
-      "key": "leetcode:weekly-contest-532",
-      "site": "leetcode",
-      "title": "Weekly Contest 532",
-      "url": "https://leetcode.com/contest/weekly-contest-532/",
-      "start": 1797129000,
-      "end": 1797134400,
-      "duration": 5400,
-      "kind": "contest",
-      "note": "Weekly",
-      "rated": null
-    },
-    {
-      "key": "codeforces:2296",
-      "site": "codeforces",
-      "title": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-      "url": "https://codeforces.com/contest/2296",
-      "start": 1797149100,
-      "end": 1797167100,
-      "duration": 18000,
-      "kind": "contest",
-      "note": "ICPC",
-      "rated": null
-    },
-    {
-      "key": "atcoder:agc080",
-      "site": "atcoder",
-      "title": "AtCoder Grand Contest 080",
-      "url": "https://atcoder.jp/contests/agc080",
-      "start": 1797163200,
-      "end": 1797174000,
-      "duration": 10800,
-      "kind": "contest",
-      "note": "Rated ≥ 2400",
-      "rated": null
     },
     {
       "key": "codechef:88458",
@@ -101,7 +41,7 @@
     {
       "key": "codeforces:2297",
       "site": "codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1141 (Div. 2)",
       "url": "https://codeforces.com/contest/2297",
       "start": 1797345300,
       "end": 1797352500,
@@ -135,6 +75,18 @@
       "rated": null
     },
     {
+      "key": "leetcode:weekly-contest-533",
+      "site": "leetcode",
+      "title": "Weekly Contest 533",
+      "url": "https://leetcode.com/contest/weekly-contest-533/",
+      "start": 1797733800,
+      "end": 1797739200,
+      "duration": 5400,
+      "kind": "contest",
+      "note": "Weekly",
+      "rated": null
+    },
+    {
       "key": "atcoder:abc489",
       "site": "atcoder",
       "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
@@ -144,6 +96,18 @@
       "duration": 6000,
       "kind": "contest",
       "note": "Rated ≤ 1999",
+      "rated": null
+    },
+    {
+      "key": "codeforces:2298",
+      "site": "codeforces",
+      "title": "Codeforces Round 1142 (Div. 3)",
+      "url": "https://codeforces.com/contest/2298",
+      "start": 1797950100,
+      "end": 1797958200,
+      "duration": 8100,
+      "kind": "contest",
+      "note": "ICPC",
       "rated": null
     },
     {
@@ -272,17 +236,17 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     },
     {
       "id": "codechef",
@@ -290,7 +254,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     },
     {
       "id": "leetcode",
@@ -298,15 +262,15 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     },
     {
       "id": "hackerrank",
       "name": "HackerRank",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     },
     {
       "id": "hackerearth",
@@ -314,7 +278,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797128556
+      "last_success": 1797179127
     }
   ]
 }
