@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1797415067,
+  "generated_at": 1797450603,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -13,18 +13,6 @@
       "kind": "contest",
       "note": "",
       "rated": false
-    },
-    {
-      "key": "codechef:84884",
-      "site": "codechef",
-      "title": "Starters 269(Rated till 6 Star)",
-      "url": "https://www.codechef.com/START269",
-      "start": 1797431400,
-      "end": 1797438600,
-      "duration": 7200,
-      "kind": "contest",
-      "note": "",
-      "rated": null
     },
     {
       "key": "leetcode:biweekly-contest-198",
@@ -125,7 +113,7 @@
     {
       "key": "codeforces:2305",
       "site": "codeforces",
-      "title": "Codeforces Round (Div. 3)",
+      "title": "Codeforces Round 1143 (Div. 3)",
       "url": "https://codeforces.com/contest/2305",
       "start": 1798122900,
       "end": 1798131900,
@@ -161,7 +149,7 @@
     {
       "key": "codeforces:2300",
       "site": "codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1144 (Div. 2)",
       "url": "https://codeforces.com/contest/2300",
       "start": 1798295700,
       "end": 1798302900,
@@ -298,7 +286,7 @@
       "ok": true,
       "count": 7,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     },
     {
       "id": "atcoder",
@@ -306,15 +294,15 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     },
     {
       "id": "codechef",
       "name": "CodeChef",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     },
     {
       "id": "leetcode",
@@ -322,7 +310,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     },
     {
       "id": "hackerrank",
@@ -330,7 +318,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     },
     {
       "id": "hackerearth",
@@ -338,7 +326,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797415067
+      "last_success": 1797450603
     }
   ]
 }
