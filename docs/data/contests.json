@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1797559112,
+  "generated_at": 1797580630,
   "contests": [
     {
       "key": "hackerrank:407567",
@@ -60,6 +60,18 @@
       "duration": 6000,
       "kind": "contest",
       "note": "Rated ≤ 1999",
+      "rated": null
+    },
+    {
+      "key": "codechef:89886",
+      "site": "codechef",
+      "title": "Monday Munch - DSA Challenge 034 (Rated)",
+      "url": "https://www.codechef.com/DSAMONDAY034",
+      "start": 1797859800,
+      "end": 1797870600,
+      "duration": 10800,
+      "kind": "contest",
+      "note": "",
       "rated": null
     },
     {
@@ -310,7 +322,7 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     },
     {
       "id": "atcoder",
@@ -318,15 +330,15 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     },
     {
       "id": "codechef",
       "name": "CodeChef",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     },
     {
       "id": "leetcode",
@@ -334,7 +346,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     },
     {
       "id": "hackerrank",
@@ -342,7 +354,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     },
     {
       "id": "hackerearth",
@@ -350,7 +362,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797559112
+      "last_success": 1797580630
     }
   ]
 }
