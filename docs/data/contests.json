@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1797580630,
+  "generated_at": 1797605215,
   "contests": [
-    {
-      "key": "hackerrank:407567",
-      "site": "hackerrank",
-      "title": "RL Gym Hackathon",
-      "url": "https://www.hackerrank.com/contests/rl-gym-dec-26",
-      "start": 1796445000,
-      "end": 1797597000,
-      "duration": 1152000,
-      "kind": "contest",
-      "note": "",
-      "rated": false
-    },
     {
       "key": "leetcode:biweekly-contest-198",
       "site": "leetcode",
@@ -322,7 +310,7 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     },
     {
       "id": "atcoder",
@@ -330,7 +318,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     },
     {
       "id": "codechef",
@@ -338,7 +326,7 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     },
     {
       "id": "leetcode",
@@ -346,15 +334,15 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     },
     {
       "id": "hackerrank",
       "name": "HackerRank",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     },
     {
       "id": "hackerearth",
@@ -362,7 +350,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797580630
+      "last_success": 1797605215
     }
   ]
 }
