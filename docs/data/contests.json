@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1797687367,
+  "generated_at": 1797702917,
   "contests": [
-    {
-      "key": "leetcode:biweekly-contest-198",
-      "site": "leetcode",
-      "title": "Biweekly Contest 198",
-      "url": "https://leetcode.com/contest/biweekly-contest-198/",
-      "start": 1797690600,
-      "end": 1797696000,
-      "duration": 5400,
-      "kind": "contest",
-      "note": "Weekly",
-      "rated": null
-    },
     {
       "key": "leetcode:weekly-contest-533",
       "site": "leetcode",
@@ -310,7 +298,7 @@
       "ok": true,
       "count": 9,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     },
     {
       "id": "atcoder",
@@ -318,7 +306,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     },
     {
       "id": "codechef",
@@ -326,15 +314,15 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     },
     {
       "id": "leetcode",
       "name": "LeetCode",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     },
     {
       "id": "hackerrank",
@@ -342,7 +330,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     },
     {
       "id": "hackerearth",
@@ -350,7 +338,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1797687367
+      "last_success": 1797702917
     }
   ]
 }
