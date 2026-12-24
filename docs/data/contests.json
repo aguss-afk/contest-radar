@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "generated_at": 1798131614,
+  "generated_at": 1798149512,
   "contests": [
     {
-      "key": "codeforces:2305",
+      "key": "codeforces:gym-106925",
       "site": "codeforces",
-      "title": "Codeforces Round 1143 (Div. 3)",
-      "url": "https://codeforces.com/contest/2305",
-      "start": 1798123500,
-      "end": 1798132500,
-      "duration": 9000,
-      "kind": "contest",
-      "note": "ICPC",
+      "title": "ICPC Asia Dhaka Regional 2026 — Replay Contest",
+      "url": "https://codeforces.com/gym/106925",
+      "start": 1798207500,
+      "end": 1798225500,
+      "duration": 18000,
+      "kind": "gym",
+      "note": "Gym",
       "rated": null
     },
     {
@@ -238,7 +238,7 @@
       "ok": true,
       "count": 5,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     },
     {
       "id": "atcoder",
@@ -246,7 +246,7 @@
       "ok": true,
       "count": 10,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     },
     {
       "id": "codechef",
@@ -254,7 +254,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     },
     {
       "id": "leetcode",
@@ -262,7 +262,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     },
     {
       "id": "hackerrank",
@@ -270,7 +270,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     },
     {
       "id": "hackerearth",
@@ -278,7 +278,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798131614
+      "last_success": 1798149512
     }
   ]
 }
