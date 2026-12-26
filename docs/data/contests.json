@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1798249592,
+  "generated_at": 1798272555,
   "contests": [
-    {
-      "key": "atcoder:ahc076",
-      "site": "atcoder",
-      "title": "AtCoder Heuristic Contest 076",
-      "url": "https://atcoder.jp/contests/ahc076",
-      "start": 1798264800,
-      "end": 1798279200,
-      "duration": 14400,
-      "kind": "contest",
-      "note": "Rated All",
-      "rated": null
-    },
     {
       "key": "atcoder:abc490",
       "site": "atcoder",
@@ -238,15 +226,15 @@
       "ok": true,
       "count": 4,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     },
     {
       "id": "codechef",
@@ -254,7 +242,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     },
     {
       "id": "leetcode",
@@ -262,7 +250,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     },
     {
       "id": "hackerrank",
@@ -270,7 +258,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     },
     {
       "id": "hackerearth",
@@ -278,7 +266,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798249592
+      "last_success": 1798272555
     }
   ]
 }
