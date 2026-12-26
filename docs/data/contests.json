@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1798296825,
+  "generated_at": 1798312558,
   "contests": [
-    {
-      "key": "codeforces:2300",
-      "site": "codeforces",
-      "title": "Codeforces Round 1144 (Div. 2)",
-      "url": "https://codeforces.com/contest/2300",
-      "start": 1798296300,
-      "end": 1798303500,
-      "duration": 7200,
-      "kind": "contest",
-      "note": "CF",
-      "rated": null
-    },
     {
       "key": "leetcode:weekly-contest-534",
       "site": "leetcode",
@@ -224,9 +212,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     },
     {
       "id": "atcoder",
@@ -234,7 +222,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     },
     {
       "id": "codechef",
@@ -242,7 +230,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     },
     {
       "id": "leetcode",
@@ -250,7 +238,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     },
     {
       "id": "hackerrank",
@@ -258,7 +246,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     },
     {
       "id": "hackerearth",
@@ -266,7 +254,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798296825
+      "last_success": 1798312558
     }
   ]
 }
