@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1798362717,
+  "generated_at": 1798387923,
   "contests": [
-    {
-      "key": "atcoder:agc081",
-      "site": "atcoder",
-      "title": "AtCoder Grand Contest 081",
-      "url": "https://atcoder.jp/contests/agc081",
-      "start": 1798372800,
-      "end": 1798383600,
-      "duration": 10800,
-      "kind": "contest",
-      "note": "Rated ≥ 2400",
-      "rated": null
-    },
     {
       "key": "codechef:92061",
       "site": "codechef",
@@ -226,15 +214,15 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     },
     {
       "id": "codechef",
@@ -242,7 +230,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     },
     {
       "id": "leetcode",
@@ -250,7 +238,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     },
     {
       "id": "hackerrank",
@@ -258,7 +246,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     },
     {
       "id": "hackerearth",
@@ -266,7 +254,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798362717
+      "last_success": 1798387923
     }
   ]
 }
