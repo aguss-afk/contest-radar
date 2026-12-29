@@ -1,19 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1798563398,
+  "generated_at": 1798583738,
   "contests": [
-    {
-      "key": "codeforces:2301",
-      "site": "codeforces",
-      "title": "Good Bye 2026",
-      "url": "https://codeforces.com/contest/2301",
-      "start": 1798554900,
-      "end": 1798565700,
-      "duration": 10800,
-      "kind": "contest",
-      "note": "CF",
-      "rated": null
-    },
     {
       "key": "codechef:84892",
       "site": "codechef",
@@ -212,9 +200,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     },
     {
       "id": "atcoder",
@@ -222,7 +210,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     },
     {
       "id": "codechef",
@@ -230,7 +218,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     },
     {
       "id": "leetcode",
@@ -238,7 +226,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     },
     {
       "id": "hackerrank",
@@ -246,7 +234,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     },
     {
       "id": "hackerearth",
@@ -254,7 +242,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798563398
+      "last_success": 1798583738
     }
   ]
 }
