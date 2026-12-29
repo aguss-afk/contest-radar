@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": 1798533970,
+  "generated_at": 1798563398,
   "contests": [
     {
       "key": "codeforces:2301",
@@ -89,7 +89,7 @@
     {
       "key": "codeforces:2307",
       "site": "codeforces",
-      "title": "Codeforces Round (Div. 2)",
+      "title": "Codeforces Round 1145 (Div. 2)",
       "url": "https://codeforces.com/contest/2307",
       "start": 1799332500,
       "end": 1799339700,
@@ -147,6 +147,18 @@
       "rated": null
     },
     {
+      "key": "codeforces:2308",
+      "site": "codeforces",
+      "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
+      "url": "https://codeforces.com/contest/2308",
+      "start": 1799764500,
+      "end": 1799771700,
+      "duration": 7200,
+      "kind": "contest",
+      "note": "ICPC",
+      "rated": null
+    },
+    {
       "key": "atcoder:agc082",
       "site": "atcoder",
       "title": "AtCoder Grand Contest 082",
@@ -200,9 +212,9 @@
       "id": "codeforces",
       "name": "Codeforces",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     },
     {
       "id": "atcoder",
@@ -210,7 +222,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     },
     {
       "id": "codechef",
@@ -218,7 +230,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     },
     {
       "id": "leetcode",
@@ -226,7 +238,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     },
     {
       "id": "hackerrank",
@@ -234,7 +246,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     },
     {
       "id": "hackerearth",
@@ -242,7 +254,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798533970
+      "last_success": 1798563398
     }
   ]
 }
