@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated_at": 1798599669,
+  "generated_at": 1798627381,
   "contests": [
     {
       "key": "codechef:84892",
       "site": "codechef",
-      "title": "Starters 271",
+      "title": "Starters 271(Rated till 6 Star)",
       "url": "https://www.codechef.com/START271",
       "start": 1798641000,
       "end": 1798648200,
@@ -202,7 +202,7 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     },
     {
       "id": "atcoder",
@@ -210,7 +210,7 @@
       "ok": true,
       "count": 8,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     },
     {
       "id": "codechef",
@@ -218,7 +218,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     },
     {
       "id": "leetcode",
@@ -226,7 +226,7 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     },
     {
       "id": "hackerrank",
@@ -234,7 +234,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     },
     {
       "id": "hackerearth",
@@ -242,7 +242,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798599669
+      "last_success": 1798627381
     }
   ]
 }
