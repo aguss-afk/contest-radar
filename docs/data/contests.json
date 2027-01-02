@@ -1,31 +1,7 @@
 {
   "schema": 1,
-  "generated_at": 1798883587,
+  "generated_at": 1798908300,
   "contests": [
-    {
-      "key": "atcoder:abc491",
-      "site": "atcoder",
-      "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
-      "url": "https://atcoder.jp/contests/abc491",
-      "start": 1798891200,
-      "end": 1798897200,
-      "duration": 6000,
-      "kind": "contest",
-      "note": "Rated ≤ 1999",
-      "rated": null
-    },
-    {
-      "key": "leetcode:biweekly-contest-199",
-      "site": "leetcode",
-      "title": "Biweekly Contest 199",
-      "url": "https://leetcode.com/contest/biweekly-contest-199/",
-      "start": 1798900200,
-      "end": 1798905600,
-      "duration": 5400,
-      "kind": "contest",
-      "note": "Weekly",
-      "rated": null
-    },
     {
       "key": "leetcode:weekly-contest-535",
       "site": "leetcode",
@@ -202,15 +178,15 @@
       "ok": true,
       "count": 3,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     },
     {
       "id": "codechef",
@@ -218,15 +194,15 @@
       "ok": true,
       "count": 2,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     },
     {
       "id": "leetcode",
       "name": "LeetCode",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     },
     {
       "id": "hackerrank",
@@ -234,7 +210,7 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     },
     {
       "id": "hackerearth",
@@ -242,7 +218,7 @@
       "ok": true,
       "count": 0,
       "error": null,
-      "last_success": 1798883587
+      "last_success": 1798908300
     }
   ]
 }
